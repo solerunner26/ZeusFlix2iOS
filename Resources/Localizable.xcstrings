@@ -1,0 +1,279 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "action.details" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Details" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "વિગતો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "विवरण" } }
+      }
+    },
+    "action.done" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Done" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "પૂર્ણ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "पूर्ण" } }
+      }
+    },
+    "action.play_now" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Play Now" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "હવે ચલાવો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "अभी चलाएं" } }
+      }
+    },
+    "action.reset_filters" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Reset Filters" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "ફિલ્ટર રીસેટ કરો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "फ़िल्टर रीसेट करें" } }
+      }
+    },
+    "action.resume" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Resume" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "ફરી શરૂ કરો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "जारी रखें" } }
+      }
+    },
+    "action.resume_at %lld" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Resume at %lldm" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "%lld મિનિટથી શરૂ કરો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "%lld मिनट से जारी रखें" } }
+      }
+    },
+    "action.retry" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Retry" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "ફરી પ્રયાસ કરો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "पुनः प्रयास करें" } }
+      }
+    },
+    "category.all" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "All" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "બધું" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "सभी" } }
+      }
+    },
+    "category.anime" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Anime" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "એનિમે" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "एनीमे" } }
+      }
+    },
+    "category.docs" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Docs" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "ડોક્યુમેન્ટરી" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "डॉक्यूमेंट्री" } }
+      }
+    },
+    "category.movies" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Movies" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "મૂવીઝ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "फ़िल्में" } }
+      }
+    },
+    "category.series" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Series" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "સિરીઝ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "सीरीज़" } }
+      }
+    },
+    "empty.description" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Try clearing your search or choosing another category." } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "તમારી શોધ સાફ કરો અથવા અન્ય શ્રેણી પસંદ કરો." } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "अपनी खोज साफ़ करें या कोई अन्य श्रेणी चुनें।" } }
+      }
+    },
+    "empty.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No Matching Titles" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "કોઈ શીર્ષક મળ્યું નથી" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "कोई शीर्षक नहीं मिला" } }
+      }
+    },
+    "error.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Unable to Load" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "લોડ કરવામાં નિષ્ફળ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "लोड करने में असमर्थ" } }
+      }
+    },
+    "player.error_title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Playback Error" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "પ્લેબેક ભૂલ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "प्लेबैक त्रुटि" } }
+      }
+    },
+    "player.preparing" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Preparing stream..." } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "સ્ટ્રીમ તૈયાર થઈ રહી છે..." } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "स्ट्रीम तैयार हो रही है..." } }
+      }
+    },
+    "search.prompt" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search movies, series, anime..." } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "મૂવીઝ, સિરીઝ, એનિમે શોધો..." } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "फ़िल्में, सीरीज़, एनीमे खोजें..." } }
+      }
+    },
+    "section.catalog" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Catalog" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "કેટલોગ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "कैटलॉग" } }
+      }
+    },
+    "section.continue_watching" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Continue Watching" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "જોવાનું ચાલુ રાખો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "देखना जारी रखें" } }
+      }
+    },
+    "section.featured" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Featured" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "વિશેષ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "विशेष" } }
+      }
+    },
+    "section.overview" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Overview" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "સારાંશ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "सारांश" } }
+      }
+    },
+    "section.progress" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Progress Indicator" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "પ્રગતિ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "प्रगति" } }
+      }
+    },
+    "settings.clear_progress" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Clear Watch Progress" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "જોવાની પ્રગતિ સાફ કરો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "देखने की प्रगति साफ़ करें" } }
+      }
+    },
+    "settings.clear_tokens" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Clear Tokens" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "ટોકન્સ સાફ કરો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "टोकन साफ़ करें" } }
+      }
+    },
+    "settings.data_section" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Local Data & Security" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "સ્થાનિક ડેટા અને સુરક્ષા" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "स्थानीय डेटा और सुरक्षा" } }
+      }
+    },
+    "settings.feed_url" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Custom HTTPS Catalog URL (optional)" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "કસ્ટમ HTTPS કેટલોગ URL (વૈકલ્પિક)" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "कस्टम HTTPS कैटलॉग URL (वैकल्पिक)" } }
+      }
+    },
+    "settings.keychain_section" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Keychain Credentials" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "કીચેન ઓળખપત્રો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "कीचेन क्रेडेंशियल" } }
+      }
+    },
+    "settings.language_label" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Language" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "ભાષા" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "भाषा" } }
+      }
+    },
+    "settings.language_section" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Language" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "ભાષા" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "भाषा" } }
+      }
+    },
+    "settings.save_keychain" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Save to Keychain" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "કીચેનમાં સાચવો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "कीचेन में सहेजें" } }
+      }
+    },
+    "settings.stream_token" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Stream Auth Token" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "સ્ટ્રીમ ઓથ ટોકન" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "स्ट्रीम ऑथ टोकन" } }
+      }
+    },
+    "settings.target_devices" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Target Devices" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "લક્ષ્ય ઉપકરણો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "लक्षित डिवाइस" } }
+      }
+    },
+    "settings.tmdb_token" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "TMDB Read Token" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "TMDB રીડ ટોકન" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "TMDB रीड टोकन" } }
+      }
+    },
+    "settings.transport_security" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Transport Security" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "ટ્રાન્સપોર્ટ સુરક્ષા" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "ट्रांसपोर्ट सुरक्षा" } }
+      }
+    },
+    "tab.discover" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Discover" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "શોધો" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "खोजें" } }
+      }
+    },
+    "tab.library" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Library" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "લાઇબ્રેરી" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "लाइब्रेरी" } }
+      }
+    },
+    "tab.search" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "શોધ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "खोज" } }
+      }
+    },
+    "tab.settings" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } },
+        "gu" : { "stringUnit" : { "state" : "translated", "value" : "સેટિંગ્સ" } },
+        "hi" : { "stringUnit" : { "state" : "translated", "value" : "सेटिंग्स" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
